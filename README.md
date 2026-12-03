@@ -12,6 +12,21 @@ People use GitHub to build some of the most advanced technologies in the world. 
 - **Prerequisites**: None. This exercise is a great introduction for your first day on GitHub.
 - **How long**: This exercise takes less than one hour to complete.
 
+### Not sure what to write in your profile README?
+
+Start with a short introduction and add details that feel right for you. For example:
+
+```markdown
+# Hi, I'm [your name] 👋
+
+I'm learning about [a topic or skill].
+
+- I'm interested in [something you enjoy].
+- I'm currently working on [a project or goal].
+```
+
+Replace the bracketed prompts with your own details, and leave out anything you don't want to share.
+
 In this exercise, you will:
 
 1. Create a branch
